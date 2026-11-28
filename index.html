@@ -136,8 +136,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #6e
 <div class="logo">AMIR.DEV</div>
 <div class="links"><a href="#home" class="active">خانه</a><a href="#about">درباره من</a><a href="#services">خدمات</a><a href="#prices">قیمت‌ها</a><a href="#projects">نمونه‌کارها</a><a href="#contact">تماس</a></div>
 <div style="display:flex;gap:8px">
-<a class="btn ghost" href="tel:09103313298">مشاوره</a>
-<a class="btn" href="tel:09103313298">تماس</a>
+<a class="btn ghost" href="https://eitaa.com/Hugo_Jr" target="_blank">ایتا</a>
+<a class="btn" href="https://ble.ir/xxxxxxxh" target="_blank">بله</a>
 </div>
 </nav>
 
@@ -175,22 +175,17 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #6e
 <p style="text-align:center;color:#aeeeff;margin-top:-30px;margin-bottom:35px;font-size:14px">🛒 توجه: من فقط طراحی سایت‌های فروشگاهی رو انجام می‌دم.</p>
 <div class="installment reveal">
 <div class="ic">💳</div>
-<div><h3>شرایط اقساط روی همه پکیج‌ها اعمال می‌شود</h3><p>هر پکیجی که انتخاب کنید، می‌توانید هزینه را قسطی پرداخت کنید. برای اطلاع از جزئیات، تماس بگیرید.</p></div>
+<div><h3>شرایط اقساط روی همه پکیج‌ها اعمال می‌شود</h3><p>هر پکیجی که انتخاب کنید، می‌توانید هزینه را قسطی پرداخت کنید. برای اطلاع از جزئیات، پیام دهید.</p></div>
 <span class="pill">✓ همه پکیج‌ها</span>
 </div>
-<div class="price-start reveal">
-<p>شروع قیمت طراحی سایت از</p>
-<div class="amount">۲۵ میلیون</div>
-<div class="unit">تومان</div>
-<p style="color:#aeeeff;font-size:13px;margin-top:10px;line-height:1.9">💰 قیمت‌گذاری با توجه به نوع و امکانات سایت انجام می‌شود</p>
-<p style="color:#67f5c5;font-size:13px;margin-top:6px;font-weight:700">✓ شرایط اقساط وجود دارد</p>
-<a class="btn" href="tel:09103313298">برای تماس و مشاوره تماس بگیرید</a>
-</div>
+
+<!-- باکس قیمت ۲۵ میلیون طبق درخواست شما حذف شد -->
+
 <div class="offer reveal">
 <div class="tag">🔥 تخفیف استثنایی</div>
 <h3>یک سایت خیلی خوب با فقط ۷۵ میلیون تومان</h3>
 <p>این پکیج شامل <strong>چت با ربات برای پاسخ‌گویی به سوالات متداول</strong> + <strong>یک ماه پشتیبانی ۲۴ ساعته رایگان با مجموعه ما</strong> است.</p>
-<a class="btn" href="tel:09103313298">همین حالا تماس بگیر</a>
+<a class="btn" href="https://eitaa.com/Hugo_Jr" target="_blank">همین حالا پیام بده</a>
 </div>
 </section>
 
@@ -212,7 +207,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #6e
 </section>
 
 <section id="contact" class="contact">
-<div class="contact-box reveal"><div class="title" style="margin-bottom:18px"><span>LET'S WORK</span><h2>پروژه‌ای در ذهن داری؟</h2></div><p style="color:#aaa;line-height:2">برای مشاوره و سفارش طراحی سایت با من تماس بگیر.</p><a class="phone" href="tel:09103313298" id="phoneLink">۰۹۱۰۳۳۱۳۲۹۸ <span style="font-size:13px;opacity:.6">(کپی)</span></a><br><br><a class="btn" href="tel:09103313298">تماس مستقیم</a></div>
+<div class="contact-box reveal">
+    <div class="title" style="margin-bottom:18px"><span>LET'S WORK</span><h2>پروژه‌ای در ذهن داری؟</h2></div>
+    <p style="color:#aaa;line-height:2">برای مشاوره و سفارش طراحی سایت با من در ارتباط باش.</p>
+    <div style="display:flex; flex-direction:column; gap:10px; align-items:center; margin-top:20px;">
+        <a class="phone" href="https://eitaa.com/Hugo_Jr" target="_blank">@Hugo_Jr <span style="font-size:13px;opacity:.6">(ایتا)</span></a>
+        <a class="phone" href="https://ble.ir/xxxxxxxh" target="_blank">@xxxxxxxh <span style="font-size:13px;opacity:.6">(بله)</span></a>
+    </div>
+    <br><br>
+    <div class="actions" style="justify-content:center;">
+        <a class="btn" href="https://eitaa.com/Hugo_Jr" target="_blank">پیام در ایتا</a>
+        <a class="btn ghost" href="https://ble.ir/xxxxxxxh" target="_blank">پیام در بله</a>
+    </div>
+</div>
 </section>
 <script>
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
@@ -256,15 +263,7 @@ document.querySelectorAll('.btn').forEach(btn=>{
   });
 });
 
-// 5) copy phone to clipboard
-const phoneLink=document.getElementById('phoneLink'),toast=document.getElementById('toast');
-function showToast(msg){toast.textContent=msg;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1800);}
-if(phoneLink){
-  phoneLink.addEventListener('click',e=>{
-    e.preventDefault();
-    navigator.clipboard.writeText('09103313298').then(()=>showToast('شماره کپی شد ✓')).catch(()=>{location.href='tel:09103313298';});
-  });
-}
+// 5) کد کپی شماره حذف شد
 
 // parallax orbs (desktop only, respects reduced motion)
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.matchMedia('(hover:hover) and (pointer:fine)').matches){
